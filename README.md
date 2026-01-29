@@ -1,4 +1,3 @@
-# Run-Kaggle-Project-in-Vs-Code-or-Antigravity
 # How to Run a Kaggle Project using VS Code 
 
 This guide explains how to set up and run a Kaggle project from your local PC using VS Code, from scratch.
@@ -24,7 +23,7 @@ Open VS Code, go to the **Extensions** view (`Ctrl+Shift+X`), and install:
 1.  Go to your [Kaggle Account Settings](https://www.kaggle.com/settings).
 2.  Scroll down to the **API** section.
 3.  Click **"Create New Token"**.
-4.  This will download a `kaggle.json` file.
+4.  This will download a `kaggle.json` file. (Optional)
 5.  **Keep this file open** or copy the `username` and `key` from it. You will need it in Step 4.
 
 ## Step 3: Create Project Folder
